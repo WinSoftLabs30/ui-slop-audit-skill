@@ -71,7 +71,7 @@ exact two-decimal ratios, `--json` output, the `--min-score` CI gate with exit c
 generated `DESIGN.md`, shipped clean (100/100) and sloppy (0/100) fixtures, and a 126-test
 suite. Start free; upgrade when you want repeatable machine output.
 
-Paid edition on Agensi: [UI Anti-Slop Audit](https://www.agensi.io/skills/stop-your-app-looking-ai-made-ui-anti-slop-audit).
+Paid edition on Agensi: [UI Anti-Slop Audit](https://www.agensi.io/r/WINSOFTLABS30?to=/skills/stop-your-app-looking-ai-made-ui-anti-slop-audit).
 
 ## Honest limits
 
